@@ -1,0 +1,38 @@
+.team-main { max-width: 1200px; padding-block: clamp(20px, 3vw, 43px) 46px; }
+.team-topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-bottom: 16px; }
+.team-topo h1 { font-size: clamp(2rem, 6vw, 4.25rem); margin: 2px 0; letter-spacing: -.05em; }
+.team-topo .btn { margin: 0; }
+.team-main h2 { font-size: clamp(1.3rem, 3vw, 2.1rem); margin: 0 0 11px; }
+.team-main h3 { margin: 0 0 5px; font-size: 1.1rem; }
+.team-main .card { padding: clamp(13px, 2.5vw, 24px); border-radius: 10px; }
+.team-banner { display: block; }
+.team-banner img { display: block; width: 100%; height: auto; border-radius: 9px; }
+.team-main > .team-banner + section { margin-top: 29px; }
+.team-perfis { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; }
+.team-perfil img { display: block; width: 100%; aspect-ratio: 1.2; object-fit: cover; object-position: center 28%; border-radius: 7px; margin-bottom: 12px; }
+.team-perfil p { margin: 5px 0; }
+.team-perfil code, .team-compartilhar code { display: inline-block; color: var(--verde); overflow-wrap: anywhere; }
+.team-perfil .secundario, .team-compartilhar button { min-height: 36px; padding: 5px 10px; }
+.team-recrutamento { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: center; gap: 13px; }
+#team-status:empty { display: none; }
+.team-acesso { max-width: 560px; }
+#parceiro-painel { display: grid; gap: 13px; }
+#parceiro-painel section + section { margin-top: 0; }
+.team-compartilhar { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+.team-compartilhar p { margin-top: 0; font-size: .86rem; }
+.team-filtros { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)) auto auto; align-items: end; gap: 9px; }
+.team-filtros input { min-width: 0; }
+.team-metricas { display: grid; grid-template-columns: repeat(auto-fit,minmax(135px,1fr)); gap: 8px; margin: 15px 0 0; }
+.team-metricas div { border-top: 1px solid var(--linha); padding: 8px 0; }
+.team-metricas dt, .team-nota { color: var(--sec); font-size: .85rem; }
+.team-metricas dd { color: var(--texto); font-weight: 750; margin: 4px 0 0; }
+.team-historico article { padding: 10px 0; border-top: 1px solid var(--linha); }
+.team-historico article p { margin: 4px 0; }
+@media(max-width:660px) {
+  .team-banner { max-width: 310px; margin-inline: auto; }
+  .team-perfis, .team-recrutamento, .team-compartilhar { grid-template-columns: 1fr; }
+  .team-perfil:not(.team-perfil-sem-foto) { display: grid; grid-template-columns: minmax(68px, .38fr) minmax(0, 1fr); gap: 10px; }
+  .team-perfil img { aspect-ratio: .8; margin: 0; }
+  .team-recrutamento .team-banner { max-width: 265px; }
+  .team-filtros { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
