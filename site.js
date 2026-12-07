@@ -36,9 +36,10 @@ if (institucional) {
   document.querySelector('[data-site-footer] a[href="produtos.html"]').after(acessorios);
 }
 if (document.querySelector('meta[name="razeon-estatico"]')?.content === 'true') {
-  for (const link of document.querySelectorAll('[data-site-header] a[href="conta.html"], [data-site-footer] a[href="conta.html"], [data-site-footer] a[href="pedidos.html"]')) {
-    link.remove();
+  for (const link of document.querySelectorAll('[data-site-header] a[href="conta.html"], [data-site-footer] a[href="conta.html"]')) {
+    link.href = 'https://razeon-checkout.mtdressonante2008.workers.dev/conta.html';
   }
+  document.querySelector('[data-site-footer] a[href="pedidos.html"]')?.remove();
   const clube = document.createElement('a');
   clube.href = 'clube.html';
   clube.textContent = 'Clube RAZEON';
