@@ -25,7 +25,7 @@ if (!pages) apiLoja('/atendimento-contato').then(({ whatsapp, email }) => {
 }).catch(() => {});
 document.body.insertAdjacentHTML('beforeend', dialogos);
 if (institucional) {
-  topo.querySelector('.home-top').textContent = 'Vendas em breve';
+  topo.querySelector('.home-top').innerHTML = '<a href="https://razeon-checkout.mtdressonante2008.workers.dev/produtos.html#checkout">Comprar na loja RAZEON</a>';
   topo.querySelector('#abrir-carrinho').remove();
   document.querySelector('#carrinho-dialog').remove();
   document.querySelector('[data-site-footer] a[href="revenda.html"]').remove();
